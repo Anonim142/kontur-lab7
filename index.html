@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Контур — учебное портфолио веб-проектов с галереей и формой обратной связи.">
-  <meta name="theme-color" content="#f9f8fc">
-  <title>Контур — портфолио веб-проектов</title>
+  <meta name="description" content="Три остановки для прогулки по центру Петербурга. Дворцовая площадь, Медный всадник и Исаакиевский собор.">
+  <meta name="theme-color" content="#f7f7ef">
+  <title>Пешком по Петербургу — маршрут по центру</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="script.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">К основному содержанию</a>
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="#home"><img src="assets/mark.svg" alt="" width="32" height="32">Контур<span>.</span></a>
+      <a class="brand" href="#home"><img src="assets/mark.svg?v=2" alt="" width="32" height="32">Петербург пешком</a>
       <nav aria-label="Основная навигация">
         <a href="#home" aria-current="location">Главная</a>
-        <a href="#about">О проекте</a>
-        <a href="#works">Работы</a>
+        <a href="#about">О прогулке</a>
+        <a href="#works">Маршрут</a>
         <a href="#contact">Контакты</a>
       </nav>
     </div>
@@ -26,54 +26,59 @@
   <main id="main">
     <section class="wrap hero" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow">Учебное веб-портфолио</p>
-        <h1 id="hero-title">От идеи<br>до <em>интерфейса</em></h1>
-        <p class="lead">Три цифровых проекта о том, как визуальная идея помогает читать данные, изучать предметы и ориентироваться в пространстве.</p>
-        <a class="button" href="#works">Смотреть работы</a>
+        <h1 id="hero-title">Пешком по<br><em>Петербургу</em></h1>
+        <p class="lead">От Дворцовой площади к Исаакиевскому собору. Три остановки для первой прогулки по центру города.</p>
+        <a class="button" href="#works">Смотреть маршрут</a>
       </div>
-      <img class="hero-image" src="assets/hero.webp" width="1000" height="900" fetchpriority="high" alt="">
+      <img class="hero-image" src="assets/palace-hero.webp" width="1440" height="960" fetchpriority="high" alt="Дворцовая площадь с Александровской колонной и зданием Главного штаба">
     </section>
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="wrap about-inner">
-        <h2 id="about-title">О проекте</h2>
+        <h2 id="about-title">О прогулке</h2>
         <div>
-          <p>«Контур» — учебное портфолио экспериментов с веб-дизайном. Каждый макет начинается с вопроса о том, что посетителю нужно увидеть первым. Для карты это отправная точка маршрута, для цифровой коллекции — сам предмет, а для панели данных — изменение показателя во времени.</p>
-          <p>На одной странице собраны три разных подхода к этим задачам. У них общая структура карточек, но разные цвет, масштаб и ритм. Так можно сравнить решения и увидеть, почему один и тот же приём по-разному работает для фотографии, карты и графика.</p>
+          <p>Начните с Дворцовой площади. Здесь удобно остановиться и посмотреть, как вокруг Александровской колонны расположились Зимний дворец и Главный штаб. Затем обойдите Адмиралтейство со стороны Александровского сада и выйдите на Сенатскую площадь к Медному всаднику.</p>
+          <p>От памятника направляйтесь к Исаакиевскому собору. На последней остановке отойдите на противоположную сторону площади, чтобы увидеть собор целиком. Все три места можно осмотреть с улицы, поэтому маршрут подходит и для прогулки без посещения музеев.</p>
+          <p><a href="https://visit-petersburg.ru/route/tp-48-ansambl-tsentralnykh-ploshchadey/">Площади центра на Visit Petersburg</a></p>
         </div>
       </div>
     </section>
     <section class="wrap works" id="works" aria-labelledby="works-title">
       <div class="section-intro">
-        <h2 id="works-title">Работы</h2>
-        <p>Карточки открывают описание задачи и решения.</p>
+        <h2 id="works-title">Три остановки</h2>
+        <p>Нажмите на карточку, чтобы узнать, что посмотреть.</p>
       </div>
       <div class="gallery">
         <article class="project">
-          <button class="project-open" aria-haspopup="dialog" type="button" data-project="route">
-            <img src="assets/route.webp" alt="Светлая схема кварталов с зелёным пешеходным маршрутом" width="900" height="650" loading="lazy">
-            <span class="project-label"><strong>Пешком</strong><span>Карта маршрута</span></span>
+          <button class="project-open" aria-haspopup="dialog" type="button" data-project="palace">
+            <img src="assets/palace.webp" alt="" width="900" height="650" loading="lazy">
+            <span class="project-label"><strong>Дворцовая площадь</strong><span>Александровская колонна и арка Главного штаба</span></span>
           </button>
         </article>
         <article class="project">
-          <button class="project-open" aria-haspopup="dialog" type="button" data-project="film">
-            <img src="assets/camera.webp" alt="Плёночный фотоаппарат Зоркий-4 с объективом Юпитер-8" width="900" height="650" loading="lazy">
-            <span class="project-label"><strong>Кадр 36</strong><span>Цифровая коллекция</span></span>
+          <button class="project-open" aria-haspopup="dialog" type="button" data-project="horseman">
+            <img src="assets/horseman.webp" alt="" width="900" height="650" loading="lazy">
+            <span class="project-label"><strong>Медный всадник</strong><span>Памятник Петру I на Сенатской площади</span></span>
           </button>
         </article>
         <article class="project">
-          <button class="project-open" aria-haspopup="dialog" type="button" data-project="wave">
-            <img src="assets/wave.webp" alt="Сиреневый линейный график на тёмной панели с сеткой" width="900" height="650" loading="lazy">
-            <span class="project-label"><strong>Частота</strong><span>Интерфейс данных</span></span>
+          <button class="project-open" aria-haspopup="dialog" type="button" data-project="isaac">
+            <img src="assets/isaac.webp" alt="" width="900" height="650" loading="lazy">
+            <span class="project-label"><strong>Исаакиевский собор</strong><span>Гранитные колонны и золотой купол</span></span>
           </button>
         </article>
       </div>
-      <p class="credit">Фото в работе «Кадр 36» — <a href="https://commons.wikimedia.org/wiki/File:Zorki_4.jpg">RRT877, Wikimedia Commons, CC0</a>.</p>
+      <p class="credit">Фотографии Wikimedia Commons, кадрированы и сохранены в WebP.
+        <a href="https://commons.wikimedia.org/wiki/File:00_0048_Palace_Square_in_Saint_Petersburg_(Russia).jpg">Дворцовая площадь (W. Bulach)</a>,
+        <a href="https://commons.wikimedia.org/wiki/File:Bronze_Horseman.jpg">Медный всадник</a> и
+        <a href="https://commons.wikimedia.org/wiki/File:Saint_Isaac%27s_Cathedral_in_SPB.jpeg">Исаакиевский собор (Alex ‘Florstein’ Fedorov)</a>.
+        Лицензия фотографий и их обработанных версий — <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+      </p>
     </section>
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-inner">
         <div class="contact-copy">
           <h2 id="contact-title">Обратная связь</h2>
-          <p>Оставьте комментарий о проекте. Форма проверит данные и сохранит сообщение в этом браузере.</p>
+          <p>Какое место вы бы добавили к прогулке? Форма сохранит предложение в этом браузере.</p>
         </div>
         <form id="feedback">
           <div class="form-row">
@@ -89,10 +94,10 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <p>© 2026 Контур</p>
+      <p>© 2026 Пешком по Петербургу</p>
       <address aria-label="Демонстрационные контакты">
         <a href="tel:+10005550107">+1 000 555-01-07</a>
-        <a href="mailto:kontur@example.com">kontur@example.com</a>
+        <a href="mailto:walk@example.com">walk@example.com</a>
         <small>Демонстрационные контакты</small>
       </address>
       <div class="social" aria-label="Социальные сети">
