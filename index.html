@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Контур — учебное портфолио веб-проектов с галереей и формой обратной связи.">
+  <meta name="theme-color" content="#f9f8fc">
+  <title>Контур — портфолио веб-проектов</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К основному содержанию</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home"><img src="assets/mark.svg" alt="" width="32" height="32">Контур<span>.</span></a>
+      <nav aria-label="Основная навигация">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#about">О проекте</a>
+        <a href="#works">Работы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Учебное веб-портфолио</p>
+        <h1 id="hero-title">От идеи<br>до <em>интерфейса</em></h1>
+        <p class="lead">Три цифровых проекта о том, как визуальная идея помогает читать данные, изучать предметы и ориентироваться в пространстве.</p>
+        <a class="button" href="#works">Смотреть работы</a>
+      </div>
+      <img class="hero-image" src="assets/hero.webp" width="1000" height="900" fetchpriority="high" alt="">
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <h2 id="about-title">О проекте</h2>
+        <div>
+          <p>«Контур» — учебное портфолио экспериментов с веб-дизайном. Каждый макет начинается с вопроса о том, что посетителю нужно увидеть первым. Для карты это отправная точка маршрута, для цифровой коллекции — сам предмет, а для панели данных — изменение показателя во времени.</p>
+          <p>На одной странице собраны три разных подхода к этим задачам. У них общая структура карточек, но разные цвет, масштаб и ритм. Так можно сравнить решения и увидеть, почему один и тот же приём по-разному работает для фотографии, карты и графика.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap works" id="works" aria-labelledby="works-title">
+      <div class="section-intro">
+        <h2 id="works-title">Работы</h2>
+        <p>Карточки открывают описание задачи и решения.</p>
+      </div>
+      <div class="gallery">
+        <article class="project">
+          <button class="project-open" aria-haspopup="dialog" type="button" data-project="route">
+            <img src="assets/route.webp" alt="Светлая схема кварталов с зелёным пешеходным маршрутом" width="900" height="650" loading="lazy">
+            <span class="project-label"><strong>Пешком</strong><span>Карта маршрута</span></span>
+          </button>
+        </article>
+        <article class="project">
+          <button class="project-open" aria-haspopup="dialog" type="button" data-project="film">
+            <img src="assets/camera.webp" alt="Плёночный фотоаппарат Зоркий-4 с объективом Юпитер-8" width="900" height="650" loading="lazy">
+            <span class="project-label"><strong>Кадр 36</strong><span>Цифровая коллекция</span></span>
+          </button>
+        </article>
+        <article class="project">
+          <button class="project-open" aria-haspopup="dialog" type="button" data-project="wave">
+            <img src="assets/wave.webp" alt="Сиреневый линейный график на тёмной панели с сеткой" width="900" height="650" loading="lazy">
+            <span class="project-label"><strong>Частота</strong><span>Интерфейс данных</span></span>
+          </button>
+        </article>
+      </div>
+      <p class="credit">Фото в работе «Кадр 36» — <a href="https://commons.wikimedia.org/wiki/File:Zorki_4.jpg">RRT877, Wikimedia Commons, CC0</a>.</p>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div class="contact-copy">
+          <h2 id="contact-title">Обратная связь</h2>
+          <p>Оставьте комментарий о проекте. Форма проверит данные и сохранит сообщение в этом браузере.</p>
+        </div>
+        <form id="feedback">
+          <div class="form-row">
+            <label>Имя<input name="name" autocomplete="name" required maxlength="100"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+          </div>
+          <label>Сообщение<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+          <button class="button" type="submit">Сохранить сообщение</button>
+          <p id="feedback-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <p>© 2026 Контур</p>
+      <address aria-label="Демонстрационные контакты">
+        <a href="tel:+10005550107">+1 000 555-01-07</a>
+        <a href="mailto:kontur@example.com">kontur@example.com</a>
+        <small>Демонстрационные контакты</small>
+      </address>
+      <div class="social" aria-label="Социальные сети">
+        <a href="https://vk.com/" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 17c-5.5 0-8.6-3.8-8.7-10h2.8c.1 4.6 2.1 6.5 3.7 6.9V7h2.6v3.9c1.6-.2 3.2-2 3.7-3.9h2.6c-.4 2.4-2.1 4.2-3.2 4.9 1.1.6 3 2.2 3.7 5.1h-2.9c-.5-1.8-2-3.5-3.9-3.7V17z"/></svg></a>
+        <a href="https://telegram.org/" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 4.9c.6-.2 1.1.3.9 1l-2.8 13.3c-.2.8-.8 1-1.5.6l-4.3-3.2-2 2c-.3.2-.5.4-.9.4l.3-4.4 8-7.2c.4-.3-.1-.5-.5-.2l-9.8 6.2-4.3-1.3c-.8-.3-.8-.9.2-1.3z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="project-dialog" aria-labelledby="project-title">
+    <div class="dialog-inner">
+      <form method="dialog"><button class="close" type="submit" aria-label="Закрыть">×</button></form>
+      <h2 id="project-title"></h2>
+      <p id="project-description"></p>
+    </div>
+  </dialog>
+</body>
+</html>
