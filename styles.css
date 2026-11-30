@@ -63,7 +63,6 @@ textarea { resize: vertical; }
 footer { color: #d8e5de; background: #152c23; border-top: 1px solid #476356; }
 .footer-inner { display: flex; gap: 1rem 2rem; align-items: center; flex-wrap: wrap; justify-content: space-between; padding-block: 1.45rem; }
 address { display: flex; align-items: baseline; gap: .4rem 1rem; flex-wrap: wrap; font-style: normal; font-size: .9375rem; }
-address small { color: #b9cec3; font-size: .875rem; }
 .social { display: flex; gap: .6rem; }
 .social a { width: 2.5rem; height: 2.5rem; display: grid; place-items: center; color: white; border: 1px solid #819d91; border-radius: 50%; }
 .social a:hover { background: #395a4a; }
